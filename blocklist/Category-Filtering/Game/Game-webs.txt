@@ -1,1 +1,137 @@
-Game-webs
+! Title: Top 100 Online Browser Games Blocklist
+! Description: Categorized domain list for AdGuard Home (HTML5, Flash, IO, Indie, Retro, Casual)
+! Format: AdGuard Home / Adblock Syntax
+
+! ==========================================
+! 1. HTML5 Game Portals (คล้าย Poki มากที่สุด)
+! ==========================================
+||poki.com^
+||crazygames.com^
+||y8.com^
+||friv.com^
+||kizi.com^
+||silvergames.com^
+||lagged.com^
+||gamepix.com^
+||miniplay.com^
+||playhop.com^
+||gamedistribution.com^
+||softgames.com^
+||famobi.com^
+||addictinggames.com^
+||1001games.com^
+||gamesnacks.com^
+||onlinegames.io^
+||twoplayergames.org^
+||play-games.com^
+||games.co.uk^
+||gameflare.com^
+||now.gg^
+||roblox.com^
+
+! ==========================================
+! 2. Classic Flash & Legacy Game Portals
+! ==========================================
+||kongregate.com^
+||armorgames.com^
+||newgrounds.com^
+||miniclip.com^
+||coolmathgames.com^
+||pogo.com^
+||shockwave.com^
+||agame.com^
+||arkadium.com^
+||bigfishgames.com^
+||gamehouse.com^
+||bored.com^
+||flasharch.com^
+||flashpointarchive.org^
+
+! ==========================================
+! 3. IO & Instant Multiplayer Games
+! ==========================================
+||iogames.space^
+||slither.io^
+||agar.io^
+||diep.io^
+||krunker.io^
+||skribbl.io^
+||gartic.io^
+||garticphone.com^
+||survev.io^
+||shellshock.io^
+||paper-io.com^
+||hole-io.com^
+||zombsroyale.io^
+||moomoo.io^
+||lordz.io^
+||smashkarts.io^
+||codenames.game^
+
+! ==========================================
+! 4. Indie & Creator Game Platforms
+! ==========================================
+||itch.io^
+||gamejolt.com^
+||gd.games^
+||lexaloffle.com^
+||neal.fun^
+||boredbutton.com^
+||kbhgames.com^
+||fnf.io^
+||gamedesign.jp^
+
+! ==========================================
+! 5. Kids, Casual & Dress-up Games
+! ==========================================
+||girlgogames.com^
+||girlsgames.com^
+||dressupgames.com^
+||cartoonnetwork.com^
+||nick.com^
+||pbskids.org^
+||abcya.com^
+||funbrain.com^
+||hoodamath.com^
+||mathplayground.com^
+||primarygames.com^
+||freegames.org^
+
+! ==========================================
+! 6. Board Games, Card Games, Puzzle & Quiz
+! ==========================================
+||lichess.org^
+||chess.com^
+||247games.com^
+||cardgames.io^
+||boardgamearena.com^
+||sudoku.com^
+||jigsawplanet.com^
+||geoguessr.com^
+||worldle.teuteuf.fr^
+||sporcle.com^
+||jetpunk.com^
+
+! ==========================================
+! 7. Retro, Arcade & Emulator Sites
+! ==========================================
+||classicreload.com^
+||retrogames.cc^
+||emulatorgames.online^
+||playclassic.games^
+||pacman.cc^
+||tetris.com^
+||play2048.co^
+
+! ==========================================
+! [CAUTION] Shared Platforms / Subpath Only
+! หมายเหตุ: เว็บกลุ่มนี้เป็นแพลตฟอร์มใหญ่ที่มีบริการอื่นด้วย
+! DNS Blocklist ไม่สามารถบล็อกเฉพาะ Subpath (/games) ได้
+! หากบล็อกจะกระทบการใช้งานบริการหลักของโดเมนนั้น จึง Comment ปิดไว้ให้ก่อน
+! ==========================================
+! ||msn.com^
+! ||games.yahoo.com^
+! ||scratch.mit.edu^
+! ||construct.net^
+! ||archive.org^
+! ||nytimes.com^
